@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ana_taraf")(type "KiCad")(uri "${KIPRJMOD}/ana_taraf.pretty")(options "")(descr "dizgi_v1 ana taraf karti ayak izleri"))
+)

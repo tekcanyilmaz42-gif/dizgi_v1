@@ -1,0 +1,53 @@
+﻿Kablo;Nereden - nereye;Tip;Modeldeki boy (mm);Kesim boyu (mm)
+Y motor kablosu;Y motoru -> Y kartı J4;Motor sargıları, 4x AWG24, XH/PH uçlu;50;100
+Y2 motor kablosu;Y2 motoru -> Y2 kartı J4;Motor sargıları, 4x AWG24, XH/PH uçlu;50;100
+X motor kablosu;X motoru -> X kartı J4;Motor sargıları, 4x AWG24, XH/PH uçlu;50;100
+Z motor kablosu;Z motoru -> Z kartı J4;Motor sargıları, 4x AWG24, XH/PH uçlu;50;100
+C motor kablosu;C motoru -> C kartı J4;Motor sargıları, 4x AWG24, XH/PH uçlu;50;100
+Hat 0;Ana kart J3 -> hat ayırıcı (karttan çıkan tek hat);CANH/CANL + 12V/GND, 4x AWG22, CAN çifti bükümlü;146;200
+Hat 1;Hat ayırıcı -> Y kartı J1;CANH/CANL + 12V/GND, 4x AWG22, CAN çifti bükümlü;867;1000
+Hat 2;Y kartı J2 -> Y2 kartı J1, tepsi üstünden;CANH/CANL + 12V/GND, 4x AWG22, CAN çifti bükümlü;936;1100
+Hat 3;Y2 kartı J2 -> X kartı J1;CANH/CANL + 12V/GND, 4x AWG22, CAN çifti bükümlü;992;1150
+Hat 4;X kartı J2 -> Z kartı J1;CANH/CANL + 12V/GND, 4x AWG22, CAN çifti bükümlü;289;400
+Hat 5;"Z kartı J2 -> C kartı J1; C kartında 120R jumper takılı";CANH/CANL + 12V/GND, 4x AWG22, CAN çifti bükümlü;163;250
+Hortum 1;T parça -> kanül;Silikon hortum 4x6 mm;1441;1600
+Hortum 4;T parça -> valf COM;Silikon hortum 4x6 mm;12;30
+Hortum 5;T parça -> XGZP6847A;Silikon hortum 4x6 mm;128;200
+Hortum 6;Valf NC -> pompa emiş ağzı, arada T parça 2;Silikon hortum 4x6 mm;101;150
+USB;Ana kart J5 -> Pi 4 USB, hazır kısa kablo;USB-C - USB-A veri kablosu, kısa;48;150
+USB kamera;Pi 4 USB -> üst kamera;USB 2.0 kamera kablosu;1805;2000
+LED üst;Ana kart J9 -> üst LED halkası;2x AWG24;1705;1900
+LED alt;Ana kart J10 -> alt LED halkası, tabla altından;2x AWG24;631;750
+Pompa;Ana kart J7 -> pompa motoru;2x AWG22;214;300
+Valf;Ana kart J8 -> valf bobini;2x AWG24;190;250
+Basınç sensörü;Ana kart J6 -> XGZP6847A;3x AWG24;189;250
+Acil stop;Ana kart J2 -> acil stop NC kontağı;2x AWG18, kılıflı;307;400
+Adaptör +12V;Adaptör +12V -> ana kart J1;AWG16 tek damar;91;150
+Adaptör GND;Adaptör GND -> ana kart J1;AWG16 tek damar;98;150
+220 V giriş;Priz -> adaptör L, N, toprak;3x0,75 mm² toprak hatlı, fişli;231;1500
+Pi 4 beslemesi;Ana kart J4 -> Pi 4 USB-C (5 V);2x AWG20, JST VH - USB-C fiş;145;200
+Y limit;Y limit anahtarı -> Y kartı AUX;2x AWG26;133;200
+Y2 limit;Y2 limit anahtarı -> Y2 kartı AUX;2x AWG26;108;200
+X limit;X limit anahtarı -> X kartı AUX;2x AWG26;121;200
+Z limit;Z limit anahtarı -> Z kartı AUX;2x AWG26;128;200
+Pi kamera şeridi;Pi 4 CSI -> alt kamera, tabla altından;15 damar düz şerit (FFC), 45° katlı;609;700
+A1 motor kablosu;A1 motoru -> A1 kartı J4;Motor sargıları, 4x AWG24, XH/PH uçlu;50;100
+A2 motor kablosu;A2 motoru -> A2 kartı J4;Motor sargıları, 4x AWG24, XH/PH uçlu;50;100
+A3 motor kablosu;A3 motoru -> A3 kartı J4;Motor sargıları, 4x AWG24, XH/PH uçlu;50;100
+A4 motor kablosu;A4 motoru -> A4 kartı J4;Motor sargıları, 4x AWG24, XH/PH uçlu;50;100
+A5 motor kablosu;A5 motoru -> A5 kartı J4;Motor sargıları, 4x AWG24, XH/PH uçlu;50;100
+A6 motor kablosu;A6 motoru -> A6 kartı J4;Motor sargıları, 4x AWG24, XH/PH uçlu;50;100
+Kol hattı 1;Hat ayırıcı -> A1 kartı J1;CANH/CANL + 12V/GND, 4x AWG22, CAN çifti bükümlü;260;350
+Kol hattı 2;A1 kartı J2 -> A2 kartı J1;CANH/CANL + 12V/GND, 4x AWG22, CAN çifti bükümlü;390;500
+Kol hattı 3;A2 kartı J2 -> A3 kartı J1;CANH/CANL + 12V/GND, 4x AWG22, CAN çifti bükümlü;656;750
+Kol hattı 4;A3 kartı J2 -> A4 kartı J1;CANH/CANL + 12V/GND, 4x AWG22, CAN çifti bükümlü;405;500
+Kol hattı 5;A4 kartı J2 -> A5 kartı J1;CANH/CANL + 12V/GND, 4x AWG22, CAN çifti bükümlü;199;300
+Kol hattı 6;"A5 kartı J2 -> A6 kartı J1; A6 kartında 120R jumper takılı";CANH/CANL + 12V/GND, 4x AWG22, CAN çifti bükümlü;257;350
+Kol hortumu 1;T parça 2 -> valf 2 NC (tek parça);Silikon hortum 4x6 mm;1314;1500
+Kol hortumu 3;Valf 2 COM -> tutucu;Silikon hortum 4x6 mm;957;1100
+Valf 2 sinyali;A6 kartı AUX -> MOSFET modülü -> valf 2;3x AWG26;869;1000
+A1 limit;A1 limit anahtarı -> A1 kartı AUX;2x AWG26;124;200
+A2 limit;A2 limit anahtarı -> A2 kartı AUX;2x AWG26;193;250
+A3 limit;A3 limit anahtarı -> A3 kartı AUX;2x AWG26;184;250
+A4 limit;A4 limit anahtarı -> A4 kartı AUX;2x AWG26;110;200
+A5 limit;A5 limit anahtarı -> A5 kartı AUX;2x AWG26;120;200

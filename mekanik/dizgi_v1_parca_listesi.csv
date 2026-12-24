@@ -1,0 +1,164 @@
+﻿Tür;Parça;Adet;Not
+profil;GT2 açık kayış, 6 mm;1;2 m: 2x500 mm (Y), 1x650 mm (X)
+profil;V-slot 2040 L=400;2;
+profil;V-slot 2040 L=460;2;
+profil;V-slot 2040 L=536;1;
+metal;Arka plaka (6 mm Al);1;
+metal;Yan plaka (6 mm Al);2;
+metal;Zincir tepsisi (3 mm Al);1;
+metal;Ön plaka (6 mm Al);1;
+metal;İçi boş mil 8 mm;1;8 mm h6, iç 4.2, iki uç M5 diş
+levha;Tabla;1;10 mm MDF veya alüminyum kompozit
+satın;12V 10A slim adaptör;1;"188-200 x 46-51 x 24-37 mm; ürün gelince ölçülecek"
+satın;2020 köşe bağlantısı;7;
+satın;3 yollu valf;1;DFR0866 tipi, ölçü temsili
+satın;3 yollu valf 12 V (tutucu), ölçü temsili;1;
+satın;Acil stop NC 22 mm, en az 5 A DC;1;
+satın;Bası yayı iç 9.2, tel 0.8, boy 18;1;
+satın;Düz avara 5 mm delik, 13 mm;6;
+satın;Esnek kaplin 5x8 mm;1;
+satın;GT2 20 diş kasnak, 5 mm delik;6;
+satın;GT2 20 diş kasnak, 8 mm delik;1;
+satın;GT2 kapalı kayış 122 mm, 6 mm;1;
+satın;GT2 kapalı kayış 220 mm, 6 mm;1;
+satın;GT2 kapalı kayış 340 mm, 6 mm;1;
+satın;Hortum T parçası 4 mm;2;
+satın;Hortum rakoru M5;2;
+satın;Kablo bağı 2,5 mm;4;
+satın;Kama pimi 2x14;1;
+satın;Koruma camı 72x2;1;
+satın;Körüklü vantuz 5 mm (4lü);1;
+satın;Küt (blunt) kanül 21G, 12.7 mm;1;
+satın;Luer-lock adaptör M5;1;
+satın;M2.5 ara parça 8 mm (4lü);1;
+satın;M3 altı köşe ara parça 10 mm, bir ucu vidalı (4lü);11;
+satın;M3 altı köşe ara parça 40 mm (4lü, ana kart);1;
+satın;M3 rampa (diş) somun, ahşap;4;alt kamera gövdesi
+satın;M5 rampa (diş) somun, ahşap;6;tabla ayakları
+satın;MGN12 ray 100 mm;1;
+satın;MGN12H araba;1;
+satın;Mikro limit anahtarı;9;
+satın;Mil bileziği 8 mm + 2.5 mm ara halka;1;
+satın;NEMA17 motor 40 mm;11;
+satın;Pi kamera şerit kablosu;1;en az 650 mm, 45° katlı
+satın;Rulman 608ZZ (8x22x7);1;
+satın;Rulman 6802ZZ (15x24x5), 2li takım;2;
+satın;Rulman 6804ZZ (20x32x7), 2li takım;3;
+satın;Rulman 6808ZZ (40x52x7), 2li takım;1;
+satın;Rulman 6811ZZ (55x72x9), 2li takım;3;
+satın;Rulman 688ZZ (8x16x5);3;
+satın;Silikon vakum hortumu 4x6 mm;1;~5 m
+satın;Spiral kablo borusu, dış 8,5-17 mm;1;"14-15: 2,2 m; 12-13: 0,5 m; 17, 11, 8,5: 0,3 m"
+satın;T8 somun;1;
+satın;T8 vida (hatve 2, adım 8), 82 mm;1;
+satın;V teker takımı (625 rulmanlı);12;
+satın;Vakum pompası;1;FIT0801 tipi, ölçü temsili
+satın;Vantuz sapı M5, yaylı (4lü);1;
+satın;Yapışkanlı kablo klipsi;3;
+satın;Çelik mil 8 h6, boy 44 mm;1;
+satın;Çelik pim 3x18 mm, 16li takım;1;
+satın;Çelik pim 4x22 mm, 21li takım;3;
+satın;Çelik pim 4x26 mm, 6lı takım;1;
+satın;Çelik pim 5x30 mm, 6lı takım;3;
+satın;Örgülü kablo kılıfı 4-6 mm;1;~6 m, hat ve sensör kabloları
+elektronik;Hat ayırıcı kart (3x JST XH 4 paralel);1;
+elektronik;LED halkası 44/26 (üst);1;
+elektronik;LED halkası 71/50 (alt);1;
+elektronik;MOSFET modülü (3,3 V girişli);1;
+elektronik;Pi kamera;1;
+elektronik;Raspberry Pi 4;1;
+elektronik;USB kamera 38x38 (M12 lens);1;
+elektronik;XGZP6847A;1;
+baskı;A1 kaide;1;
+baskı;A2 motor plakası;1;
+baskı;A2 omuz gövdesi;1;
+baskı;A3 dirsek redüktör gövdesi;1;
+baskı;A4 dirsek bloğu;1;
+baskı;A5 limit kolu;1;
+baskı;Acil stop kutusu;1;
+baskı;Adaptör klemens kapağı;1;220 V klemensini örter, adaptörü tablaya bastırır
+baskı;Adaptör uç kapağı;1;adaptörün diğer ucunu tutar, havalandırmalı
+baskı;Aktüatör A eksantrik;2;
+baskı;Aktüatör A eksantrik (A2, 8 mm mil);1;
+baskı;Aktüatör A gövdesi;1;
+baskı;Aktüatör A kapak halkası;3;
+baskı;Aktüatör A sikloid diski (alt);3;
+baskı;Aktüatör A sikloid diski (üst);3;
+baskı;Aktüatör A yatak halkası;3;
+baskı;Aktüatör A çıkış ara halkası;3;
+baskı;Aktüatör A çıkış mili;2;
+baskı;Aktüatör A çıkış mili (A2, rulman yuvalı);1;
+baskı;Aktüatör B eksantrik;1;
+baskı;Aktüatör B kapak halkası;1;
+baskı;Aktüatör B sikloid diski (alt);1;
+baskı;Aktüatör B sikloid diski (üst);1;
+baskı;Aktüatör B yatak halkası;1;
+baskı;Aktüatör B çıkış ara halkası;1;
+baskı;Aktüatör B çıkış mili;1;
+baskı;Alt kamera gövdesi;1;
+baskı;Alt kamera tepsisi;1;
+baskı;Bilek beşiği;1;
+baskı;GT2 60 diş kasnak (A5, altı köşe göbek);1;
+baskı;GT2 80 diş kasnak (A2, 8 mm mil);1;
+baskı;Hat ayırıcı altlığı;1;
+baskı;PCB köşe kelepçesi (2 sağ, 2 sol);4;
+baskı;Pompa kelepçesi;1;
+baskı;Tabla ayağı 60 mm;6;
+baskı;Tepsi braketi;2;
+baskı;Tutucu;1;
+baskı;X kayış tutucu (sağ);1;
+baskı;X kayış tutucu (sol, limit tırnaklı);1;
+baskı;X zincir kolu;1;
+baskı;Y kayış tutucu (arka, limit tırnaklı);2;
+baskı;Y kayış tutucu (ön);2;
+baskı;Y zincir kolu;1;
+baskı;Yükseltici ayak 70 mm;4;
+baskı;Z limit tutucu;1;
+baskı;Z motor braketi;1;
+baskı;Z-C kızak gövdesi;1;
+baskı;Çatal yan kolu;1;
+baskı;Çıkış tepsisi;1;
+baskı;Ön kol;1;
+baskı;Üst LED tutucu;1;
+baskı;Üst kamera braketi;1;
+baskı;Üst kol;1;
+baskı;Şerit besleyici 8x8 mm;2;
+zincir;Kablo zinciri 10x15 mm, R28, baklası 20 mm;2;Y kablo zinciri: 11 bakla
+vida;M2 fiberli somun;6;
+vida;M2.5x16 alyan (DIN 912);4;
+vida;M2.5x6 alyan (DIN 912);4;
+vida;M2.5x8 alyan (DIN 912);4;
+vida;M2x10 alyan (DIN 912);6;
+vida;M2x14 alyan (DIN 912);6;
+vida;M2x5 alyan (DIN 912);4;
+vida;M3 fiberli somun;40;
+vida;M3 ısıtmalı (heat-set) insert;14;
+vida;M3x10 alyan (DIN 912);25;
+vida;M3x12 alyan (DIN 912);20;
+vida;M3x14 alyan (DIN 912);8;
+vida;M3x16 alyan (DIN 912);12;
+vida;M3x20 alyan (DIN 912);4;
+vida;M3x25 alyan (DIN 912);8;
+vida;M3x35 alyan (DIN 912);6;
+vida;M3x45 alyan (DIN 912);18;
+vida;M3x6 alyan (DIN 912);64;
+vida;M3x8 alyan (DIN 912);10;
+vida;M4 T somun (2020);4;
+vida;M4 fiberli somun;28;
+vida;M4 ısıtmalı (heat-set) insert;16;
+vida;M4x12 alyan (DIN 912);6;
+vida;M4x16 alyan (DIN 912);16;
+vida;M4x20 alyan (DIN 912);14;
+vida;M4x30 alyan (DIN 912);12;
+vida;M5 T somun (2020);24;
+vida;M5 fiberli somun;30;
+vida;M5x12 alyan (DIN 912);8;
+vida;M5x16 alyan (DIN 912);7;
+vida;M5x20 alyan (DIN 912);6;
+vida;M5x25 alyan (DIN 912);14;
+vida;M5x30 alyan (DIN 912);4;
+vida;M5x45 alyan (DIN 912);8;
+vida;M5x65 alyan (DIN 912);4;
+vida;M5x8 alyan (DIN 912);14;
+vida;Pul M4;4;
+vida;Pul M5;1;
